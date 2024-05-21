@@ -1,4 +1,4 @@
-Welcome to the Axym-Reader wiki!
+Welcome to the wiki of speed-reader Leto!
 
 # Changelog
 - [Version 2](https://github.com/Axym-Labs/Axym-Reader/wiki/Changelog-Version-2)
